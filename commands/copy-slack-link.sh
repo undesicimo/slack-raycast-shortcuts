@@ -7,4 +7,5 @@
 # @raycast.description Copy the hovered Slack message permalink to the clipboard.
 set -eu
 cd "$(dirname "$0")/.."
-exec .build/SlackLink copy
+.build/SlackLink copy
+echo "Slack link copied"
